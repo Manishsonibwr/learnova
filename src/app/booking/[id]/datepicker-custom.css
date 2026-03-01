@@ -1,0 +1,25 @@
+.premium-calendar {
+    background-color: #0E1C1F;
+    border: 1px solid rgba(198, 167, 94, 0.4);
+    color: white;
+  }
+  
+  .react-datepicker__header {
+    background-color: #0F0F12;
+    border-bottom: 1px solid rgba(198, 167, 94, 0.4);
+  }
+  
+  .react-datepicker__day--selected,
+  .react-datepicker__day--keyboard-selected {
+    background-color: #C6A75E !important;
+    color: black !important;
+  }
+  
+  .react-datepicker__day:hover {
+    background-color: rgba(198, 167, 94, 0.3);
+  }
+  
+  .react-datepicker__current-month,
+  .react-datepicker__day-name {
+    color: #C6A75E;
+  }
